@@ -15,7 +15,7 @@ const hideInputError = (input, settings) => {
 const checkInputValidity = (input, settings) => {
   input.setCustomValidity("");
   if (input.validity.patternMismatch) {
-    input.setCustomValidity("Используйте только русские и латинские буквы, пробелы и дефисы.");
+    input.setCustomValidity(input.dataset.errorMessage);
   }
 
   if (input.validity.valid) {
